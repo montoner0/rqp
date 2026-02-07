@@ -23,7 +23,7 @@ VERSION g_ver;
 
 BOOL APIENTRY DllMain(HMODULE hModule, DWORD  ul_reason_for_call, LPVOID lpReserved)
 {
-	GetMyVersion(&g_ver, TRUE, hModule);
+	if (g_ver.major == 0) GetMyVersion(&g_ver, TRUE, hModule);
 	return TRUE;
 }
 
